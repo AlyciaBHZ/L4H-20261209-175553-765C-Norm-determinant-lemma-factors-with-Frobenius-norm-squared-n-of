@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $\\|M\\|_F^2=\\sum_{i,k}|M_{ik}|^2$ and call $M$ unitary if $M^*M=MM^*=I$. Let $M_1,\\dots,M_m$ be complex $n\\times n$ matrices with $\\|M_j\\|_F^2=n$ for every $j$. If $M_m\\cdots M_1$ is unitary, then every $M_j$ is unitary.",
+      "id": "curated-target",
+      "lean_fragment": "import Mathlib\n\n-- Lemma (normdet): M_1,…,M_m are indexed by Fin m (M 0 = M_1, …);\n-- the product M_m ⋯ M_1 is (List.ofFn M).reverse.prod.\n-- ‖M_j‖_F^2 = ∑_{i,k} |(M_j)_{ik}|^2.\ndef wishpool_target_prop : Prop :=\n  ∀ (n m : ℕ) (M : Fin m → Matrix (Fin n) (Fin n) ℂ),\n    (∀ j, ∑ i, ∑ k, ‖M j i k‖ ^ 2 = (n : ℝ)) →\n    (List.ofFn M).reverse.prod ∈ Matrix.unitaryGroup (Fin n) ℂ →\n    ∀ j, M j ∈ Matrix.unitaryGroup (Fin n) ℂ\n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-cbf8dcf833c0a70ab4e214aa618efd6b1c8b2214",
+  "reading": {
+    "en": {
+      "contribution": "The product being unitary gives determinant of modulus one, so $\\prod_j|\\det M_j|=1$. Writing $|\\det M_j|^2=\\prod_i s_i^2$ via singular values, the AM–GM inequality with the constraint $\\sum_i s_i^2=n$ gives $|\\det M_j|\\le1$, with equality only when all singular values equal 1. Hence all inequalities are equalities and each $M_j$ is unitary.",
+      "credit": "Lemma and proof by Ma and Zhang in this note.",
+      "motivation": "It is the quantum replacement for the permutation-factor lemma c2, and drives the unitary analogue of the six-flattening criterion, the replacement-tensor theorem, and the quantum half of the dual-gate corollary.",
+      "statement": "Let $\\|M\\|_F^2=\\sum_{i,k}|M_{ik}|^2$ and call $M$ unitary if $M^*M=MM^*=I$. Let $M_1,\\dots,M_m$ be complex $n\\times n$ matrices with $\\|M_j\\|_F^2=n$ for every $j$. If $M_m\\cdots M_1$ is unitary, then every $M_j$ is unitary.",
+      "title": "Norm–determinant lemma: factors with Frobenius norm squared $n$ of a unitary product are unitary"
+    },
+    "zh": {
+      "contribution": "乘积为酉矩阵意味着行列式模为一,故 $\\prod_j|\\det M_j|=1$。借助奇异值写 $|\\det M_j|^2=\\prod_i s_i^2$,在约束 $\\sum_i s_i^2=n$ 下由均值不等式得 $|\\det M_j|\\le1$,且仅当所有奇异值为 1 时取等。故所有不等式取等,每个 $M_j$ 为酉矩阵。",
+      "credit": "引理及其证明由 Ma 与 Zhang 在本文中给出。",
+      "motivation": "它是置换因子引理 c2 的量子对应,推动了六展平判据的酉类比、替换张量定理以及对偶门推论的量子部分。",
+      "statement": "记 $\\|M\\|_F^2=\\sum_{i,k}|M_{ik}|^2$,若 $M^*M=MM^*=I$ 则称 $M$ 为酉矩阵。设 $M_1,\\dots,M_m$ 为复 $n\\times n$ 矩阵,且每个 $j$ 都有 $\\|M_j\\|_F^2=n$。若 $M_m\\cdots M_1$ 是酉矩阵,则每个 $M_j$ 都是酉矩阵。",
+      "title": "范数–行列式引理:弗罗贝尼乌斯范数平方为 $n$ 的矩阵之积为酉矩阵时,各因子均为酉矩阵"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-175553-765C-Norm-determinant-lemma-factors-with-Frobenius-norm-squared-n-of",
+  "review_scope": {
+    "boundary_cases": "$m=0$ is vacuous and $n=0$ is trivial.",
+    "correspondence": {
+      "conclusion": "Each $M_j$ is unitary.",
+      "correspondence": "The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+      "definitions": "$\\|M\\|_F^2=\\sum_{i,k}|M_{ik}|^2$ (Frobenius norm). Unitary: $M^*M=MM^*=I$.",
+      "hypotheses": "$\\|M_j\\|_F^2=n$ for each $j$. $M_m\\cdots M_1$ is unitary.",
+      "reviewer": "site-review-mJfjzPDM6AiaUNXibT6zfD9iFI7p0_O83ppSPeRa4V0",
+      "scope": "Original curated target direct-8c6837d7b5108e3c89897910 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+      "source_statement": "Let $\\|M\\|_F^2=\\sum_{i,k}|M_{ik}|^2$ and call $M$ unitary if $M^*M=MM^*=I$. Let $M_1,\\dots,M_m$ be complex $n\\times n$ matrices with $\\|M_j\\|_F^2=n$ for every $j$. If $M_m\\cdots M_1$ is unitary, then every $M_j$ is unitary."
+    },
+    "dependencies": "Singular value decomposition, $|\\det M|^2=\\prod s_i^2$, and the AM–GM inequality with its equality case.",
+    "domains": "$n,m\\in\\mathbb N$; $M_1,\\dots,M_m\\in\\mathbb C^{n\\times n}$.",
+    "nonvacuity": "Any family of unitaries satisfies the hypotheses, since a unitary $n\\times n$ matrix has $\\|M\\|_F^2=n$.",
+    "preparer": "site-publication-cbf8dcf833c0a70ab4e214aa618efd6b1c8b2214",
+    "reviewer": "site-review-mJfjzPDM6AiaUNXibT6zfD9iFI7p0_O83ppSPeRa4V0",
+    "source_sha256": "95a636021a47358c7f52a12803b0e1d8651d15e532d2438a593887acdda268f2",
+    "target_digest": "e69dd36af48310255e86e2610ffc16284ddd84c16e8a657ffc01cb0c152457eb"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Haobo Ma",
+      "Wenlin Zhang"
+    ],
+    "locator": "quote_1: bytes 10206..10335 sha256 2c75c69de33d05da859d771e7424f94654c223d60e9715aa12f6788cbce9510a",
+    "path": "README.md",
+    "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23903312\", \"current_version\": 2, \"doi\": \"10.5281/zenodo.23903313\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 18509, \"sha256\": \"827ec27485b7e22ccc9dcc2565101df9820fff8639f2791e4931040902c2e6c8\", \"url\": \"/api/v1/collected-papers/pozsgay-wanless-nonlinear-classical-factors/files/source?version=2\"}, \"work\": \"pozsgay-wanless-nonlinear-classical-factors\"}",
+    "revision": "cbf8dcf833c0a70ab4e214aa618efd6b1c8b2214",
+    "sha256": "95a636021a47358c7f52a12803b0e1d8651d15e532d2438a593887acdda268f2"
+  },
+  "source_digest": "95a636021a47358c7f52a12803b0e1d8651d15e532d2438a593887acdda268f2",
+  "sources": {
+    "README.md": {
+      "sha256": "95a636021a47358c7f52a12803b0e1d8651d15e532d2438a593887acdda268f2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n-- Lemma (normdet): M_1,…,M_m are indexed by Fin m (M 0 = M_1, …);\n-- the product M_m ⋯ M_1 is (List.ofFn M).reverse.prod.\n-- ‖M_j‖_F^2 = ∑_{i,k} |(M_j)_{ik}|^2.\ndef wishpool_target_prop : Prop :=\n  ∀ (n m : ℕ) (M : Fin m → Matrix (Fin n) (Fin n) ℂ),\n    (∀ j, ∑ i, ∑ k, ‖M j i k‖ ^ 2 = (n : ℝ)) →\n    (List.ofFn M).reverse.prod ∈ Matrix.unitaryGroup (Fin n) ℂ →\n    ∀ j, M j ∈ Matrix.unitaryGroup (Fin n) ℂ\n",
+    "state": "preparing",
+    "target_digest": "e69dd36af48310255e86e2610ffc16284ddd84c16e8a657ffc01cb0c152457eb"
+  },
+  "target_id": "proposition"
+}

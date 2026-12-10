@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "$m=0$ is vacuous and $n=0$ is trivial.\n\nRetained upstream correspondence argument: The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+      "clause": "curated-target",
+      "conclusion": "Each $M_j$ is unitary.\n\nRetained upstream correspondence argument: The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+      "definitions": "$\\|M\\|_F^2=\\sum_{i,k}|M_{ik}|^2$ (Frobenius norm). Unitary: $M^*M=MM^*=I$.\n\nRetained upstream correspondence argument: The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+      "dependencies": "Singular value decomposition, $|\\det M|^2=\\prod s_i^2$, and the AM–GM inequality with its equality case.\n\nRetained upstream correspondence argument: The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+      "hypotheses": "$\\|M_j\\|_F^2=n$ for each $j$. $M_m\\cdots M_1$ is unitary.\n\nRetained upstream correspondence argument: The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+      "nonvacuity": "Any family of unitaries satisfies the hypotheses, since a unitary $n\\times n$ matrix has $\\|M\\|_F^2=n$.\n\nRetained upstream correspondence argument: The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+      "quantifiers": "For all $n,m$ and all $M_1,\\dots,M_m$: if every $\\|M_j\\|_F^2=n$ and $M_m\\cdots M_1$ is unitary, then every $M_j$ is unitary.\n\nRetained upstream correspondence argument: The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+      "scope_and_credit": "Original curated target direct-8c6837d7b5108e3c89897910 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted. Lemma and proof by Ma and Zhang in this note.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2cf48a802ba2c91b7e723c0b7fd9d7516891fa734aa2b2c0ef747992312dc332",
+  "repository": "lean4human/L4H-20261209-175553-765C-Norm-determinant-lemma-factors-with-Frobenius-norm-squared-n-of",
+  "reviewer_operation": "site-review-mJfjzPDM6AiaUNXibT6zfD9iFI7p0_O83ppSPeRa4V0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Reused the existing Mathesis independent curation audit verbatim; no fresh model review. Catalog b27a467b8136514b2a3e9c7fb8d17866242ff398 prepared-batch/pozsgay-wanless-nonlinear-classical-factors.json, original source 567d959bfad15c3aec33d8c714353600ddd1ca7b at quote_1: bytes 10206..10335 sha256 2c75c69de33d05da859d771e7424f94654c223d60e9715aa12f6788cbce9510a, Target e69dd36af48310255e86e2610ffc16284ddd84c16e8a657ffc01cb0c152457eb. Upstream audit c3f1c8aa24ca13a4485d1d34fb285300ad98b0d15463dd9c6bf18e12b5327334. Source and Target bytes and bilingual statements match the receiver frozen version. Existing audit argument: The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+  "source_digest": "95a636021a47358c7f52a12803b0e1d8651d15e532d2438a593887acdda268f2",
+  "target_id": "proposition"
+}
