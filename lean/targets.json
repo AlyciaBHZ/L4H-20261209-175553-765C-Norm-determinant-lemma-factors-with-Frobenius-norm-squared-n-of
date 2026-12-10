@@ -24,6 +24,30 @@
           "value": "它是置换因子引理 c2 的量子对应,推动了六展平判据的酉类比、替换张量定理以及对偶门推论的量子部分。\n\n乘积为酉矩阵意味着行列式模为一,故 $\\prod_j|\\det M_j|=1$。借助奇异值写 $|\\det M_j|^2=\\prod_i s_i^2$,在约束 $\\sum_i s_i^2=n$ 下由均值不等式得 $|\\det M_j|\\le1$,且仅当所有奇异值为 1 时取等。故所有不等式取等,每个 $M_j$ 为酉矩阵。"
         }
       },
+      "review": {
+        "boundary_cases": "$m=0$ is vacuous and $n=0$ is trivial.",
+        "correspondence": {
+          "conclusion": "Each $M_j$ is unitary.",
+          "correspondence": "The Frobenius condition ∑_i ∑_k ‖M j i k‖^2 = n is ‖M_j‖_F^2 = n for every j. The product (List.ofFn M).reverse.prod is M_m⋯M_1, and unitarity is membership in Matrix.unitaryGroup, which matches the source's notion. The conclusion that every M j is unitary is exactly Lemma 4, with no additional or missing hypotheses.",
+          "definitions": "$\\|M\\|_F^2=\\sum_{i,k}|M_{ik}|^2$ (Frobenius norm). Unitary: $M^*M=MM^*=I$.",
+          "hypotheses": "$\\|M_j\\|_F^2=n$ for each $j$. $M_m\\cdots M_1$ is unitary.",
+          "reviewer": "site-review-mJfjzPDM6AiaUNXibT6zfD9iFI7p0_O83ppSPeRa4V0",
+          "scope": "Original curated target direct-8c6837d7b5108e3c89897910 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $\\|M\\|_F^2=\\sum_{i,k}|M_{ik}|^2$ and call $M$ unitary if $M^*M=MM^*=I$. Let $M_1,\\dots,M_m$ be complex $n\\times n$ matrices with $\\|M_j\\|_F^2=n$ for every $j$. If $M_m\\cdots M_1$ is unitary, then every $M_j$ is unitary."
+        },
+        "dependencies": "Singular value decomposition, $|\\det M|^2=\\prod s_i^2$, and the AM–GM inequality with its equality case.",
+        "domains": "$n,m\\in\\mathbb N$; $M_1,\\dots,M_m\\in\\mathbb C^{n\\times n}$.",
+        "evidence": {
+          "audit_sha256": "2804f3542bed02d487ab12684863910281e08c652dc4a3ffcd3970c1333b8963",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2cf48a802ba2c91b7e723c0b7fd9d7516891fa734aa2b2c0ef747992312dc332"
+        },
+        "nonvacuity": "Any family of unitaries satisfies the hypotheses, since a unitary $n\\times n$ matrix has $\\|M\\|_F^2=n$.",
+        "preparer": "site-publication-cbf8dcf833c0a70ab4e214aa618efd6b1c8b2214",
+        "reviewer": "site-review-mJfjzPDM6AiaUNXibT6zfD9iFI7p0_O83ppSPeRa4V0",
+        "source_sha256": "95a636021a47358c7f52a12803b0e1d8651d15e532d2438a593887acdda268f2",
+        "target_digest": "e69dd36af48310255e86e2610ffc16284ddd84c16e8a657ffc01cb0c152457eb"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "cbf8dcf833c0a70ab4e214aa618efd6b1c8b2214",
         "sha256": "95a636021a47358c7f52a12803b0e1d8651d15e532d2438a593887acdda268f2"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "e69dd36af48310255e86e2610ffc16284ddd84c16e8a657ffc01cb0c152457eb"
     }
   }
